@@ -126,13 +126,13 @@ The API client was tested under three different scenarios:
 
 <!-- Replace the placeholder below with your screenshot -->
 
-![Invalid URL](images/task2_error1.png)
+![Invalid URL](output/task2_error1.png)
 
 **3. No Internet Connection**
 
 <!-- Replace the placeholder below with your screenshot -->
 
-![No Internet Connection](images/task2_error2.png)
+![No Internet Connection](output/task2_error2.png)
 
 ### Part 3: Prompt Engineering, RAG & AI Safety
 
