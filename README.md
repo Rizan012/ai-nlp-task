@@ -4,9 +4,30 @@
 
 This Python project covers basic NLP preprocessing, data cleaning, public API integration, and fundamental concepts related to Prompt Engineering, Retrieval-Augmented Generation (RAG), and AI Safety.
 
-It is divided into three parts, each focusing on a different aspect of working with data and AI applications.
+
+### Project Purpose
+To demonstrate practical Python skills in text preprocessing, API integration, data transformation, and an understanding of fundamental AI concepts.
+
+### Business Requirements
+- Clean and preprocess customer support ticket data.
+- Retrieve and transform data from a public REST API.
+- Handle API errors and network failures gracefully.
+- Understand basic concepts of Prompt Engineering, RAG, and AI Safety.
+
+### Data Used
+- **Support Ticket Data:** Sample JSON dataset containing customer support tickets.
+- **API Data:** Sample posts retrieved from the JSONPlaceholder public REST API.
+- **Written Scenarios:** Questions and scenarios covering Prompt Engineering, RAG, and AI Safety.
+
+### Project Goals
+- Apply basic NLP techniques to clean and prepare textual data.
+- Extract meaningful information through tokenization, stop word removal, and lemmatization.
+- Integrate public APIs and transform responses into structured data.
+- Implement error handling and fallback mechanisms.
+- Understand fundamental concepts for building reliable and secure AI applications.
 
 ## Project Structure
+It is divided into three parts, each focusing on a different aspect of working with data and AI applications.
 
 ```text
 ai-nlp-task/
@@ -82,11 +103,11 @@ The script performs the following operations:
 
 - Removes duplicate tickets based on `ticket_id`, keeping the first occurrence.
 - Filters out tickets with missing or empty queries.
-- Removes HTML tags and unnecessary whitespace.
+- Removes HTML tags using regex and unnecessary whitespace.
 - Converts text to lowercase and removes punctuation and special characters.
 - Tokenizes text into individual words.
 - Removes common English stop words.
-- Applies basic lemmatization.
+- Applies basic lemmatization using spaCY (NLTK didnt provide required origin word).
 - Generates summary statistics, including ticket counts by category and the top 5 most frequent keywords.
 
 **Output:**
@@ -147,10 +168,17 @@ Contains written answers and explanations covering three scenarios:
 ## Tech Stack
 
 - **Language:** Python 3.13.15
-- **Package Management:** uv
-- **Libraries:** Requests, spaCy, NLTK (if applicable)
+- **Package Manager:** uv
+- **Libraries:** Requests, spaCy, NLTK
 - **Data Format:** JSON
 - **Tools:** Git, GitHub, VS Code
+
+## Development Environment
+
+- **Operating System:** Windows 11 (64-bit)
+- **Processor:** Intel Core i5-12450HX
+- **RAM:** 16 GB
+- **GPU:** NVIDIA GeForce RTX 3050 6GB Laptop GPU
 
 ## Notes
 
