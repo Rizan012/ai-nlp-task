@@ -1,5 +1,6 @@
 import requests
 import logging
+import json
 
 API_URL = "https://jsonplaceholder.typicode.com/posts/abc"
 
